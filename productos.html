@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema</title>
+    <style>
+        #contenedor-productos { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px; }
+        .card { border: 1px solid #ccc; padding: 15px; border-radius: 8px; width: 200px; }
+        </style>
+</head>
+<body>
+
+    <h2>Filtado de productos</h2>
+
+    <div id="filtros">
+        <input type="text" id="busqueda" placeholder="Buscar por nombre">
+
+        <select id="categoria">
+            <option value="todos">Todas las categorías</option>
+            <option value="Herramientas">Herramientas</option>
+            <option value="Insumos">Insumos</option>
+        </select>
+
+        <label>Precio máximo: $<span id="precio-valor">100000</span></label>
+        <input type="range" id="precio-max" min="0" max="100000" value="100000">
+
+        <label><input type="checkbox" id="stock-only"> Solo en stock</label>
+    </div>
+
+    <div id="contenedor-productos"></div>
+
+    <script src="js/productos.js"></script>
+</body>
+</html>
