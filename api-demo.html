@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>API Rick and Morty</title>
+    <link rel="stylesheet" href="./CSS/app.css">
+</head>
+<body>
+    <h2>Personajes de Rick and Morty</h2>
+    
+    <input type="text" id="buscador" class="search-input" placeholder="Buscar personaje (mín. 3 letras)...">
+
+    <div id="loading" class="loading-spinner" style="display: none;">Buscando...</div>
+    <div id="info-message" style="color: var(--secondary-color); text-align: center;"></div>
+    <div id="error-message" class="error-box" style="display: none;"></div>
+    
+    <div id="contenedor-tarjetas" class="grid-container"></div>
+
+    <script src="js/api-demo.js"></script>
+</body>
+</html>
