@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tareas pendientes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .completada { text-decoration: line-through; color: gray; opacity: 0.6; }
+        .tarea-item { 
+            display: flex; 
+            justify-content: space-between; 
+            padding: 10px; 
+            border-bottom: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+        .pendiente-count { font-weight: bold; color: #ff1f1f; }
+    </style>
+</head>
+<body>
+
+    <div class="todo-container">
+        <h2>Lista de Tareas Pendientes</h2>
+        
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Nueva tarea:">
+            <button type="submit">Agregar</button>
+        </form>
+
+        <p>Tienes <span id="contador" class="pendiente-count">0</span> tareas pendientes.</p>
+
+        <ul id="lista-tareas">
+            </ul>
+    </div>
+
+    <script src="js/todo.js"></script>
+</body>
+</html>
